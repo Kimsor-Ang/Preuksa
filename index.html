@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PreukSa</title>
+    <link rel="icon" href="asset/icon.png" class="object-cover" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <style>
+      ::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="xl:overflow-y-auto flex flex-col items-center cursor-default overflow-x-hidden relative"
+  >
+    <!-- SideMenu for device less than xl -->
+    <aside
+      class="sidemenu xl:hidden hidden w-full bg-white lg:[height:calc(100vh-70px)] lg:top-[70px] [height:calc(100vh-60px)] top-[60px] absolute flex-col items-center justify-center"
+    >
+      <ul class="gap-8 flex flex-col items-center">
+        <li class="relative text-[#008559]">
+          <a class="cursor-pointer text-2xl font-medium">Home</a>
+        </li>
+        <li class="relative hover:text-[#008559] text-gray-500/80">
+          <a class="cursor-pointer text-2xl font-medium">About</a>
+        </li>
+        <li class="relative hover:text-[#008559] text-gray-500/80">
+          <a class="cursor-pointer text-2xl font-medium">Pricing</a>
+        </li>
+        <li class="relative hover:text-[#008559] text-gray-500/80">
+          <a class="cursor-pointer text-2xl font-medium">FAQs</a>
+        </li>
+        <li class="relative hover:text-[#008559] text-gray-500/80">
+          <a class="cursor-pointer text-2xl font-medium">Contact Us</a>
+        </li>
+      </ul>
+      <a
+        class="border-2 border-[#008559] text-[#008559] cursor-pointer py-3 text-xl rounded-lg font-bold mt-5 w-[95%] flex items-center justify-center"
+        >Sign In</a
+      >
+    </aside>
+    <!-- Navbar -->
+    <nav class="xl:w-[1200px] w-[90%] h-full flex items-center justify-between">
+      <div class="lg:h-[70px] w-[120px] h-[60px]">
+        <img
+          src="asset/logo.jpg"
+          class="size-full object-contain"
+          alt="PREUKSA"
+        />
+      </div>
+      <div class="w-fit h-full flex items-center gap-3">
+        <ul class="gap-5 mr-5 xl:flex hidden">
+          <li
+            class="relative text-[#008559] after:content-[''] after:w-full after:h-[2.3px] after:bg-[#008559] after:absolute after:bottom-[-5px] after:left-0"
+          >
+            <a class="cursor-pointer text-lg font-medium">Home</a>
+          </li>
+          <li class="relative hover:text-[#008559] text-gray-500/80">
+            <a class="cursor-pointer text-lg font-medium">About</a>
+          </li>
+          <li class="relative hover:text-[#008559] text-gray-500/80">
+            <a class="cursor-pointer text-lg font-medium">Pricing</a>
+          </li>
+          <li class="relative hover:text-[#008559] text-gray-500/80">
+            <a class="cursor-pointer text-lg font-medium">FAQs</a>
+          </li>
+          <li class="relative hover:text-[#008559] text-gray-500/80">
+            <a class="cursor-pointer text-lg font-medium">Contact Us</a>
+          </li>
+        </ul>
+        <a
+          class="xl:block hidden border border-[#008559] text-[#008559] cursor-pointer py-2 px-3 rounded-lg font-medium"
+          >Sign In</a
+        >
+        <a
+          class="xl:block hidden bg-[#008559] cursor-pointer py-2 px-3 rounded-lg text-white font-medium"
+          ><i class="fa-solid fa-mag"></i>
+          <i class="fa-solid fa-magnifying-glass mr-2"></i>Explore Now</a
+        >
+        <button
+          class="flex py-1.5 items-center gap-2 px-2 text-gray-500/90 hover:bg-gray-500/30 cursor-pointer rounded-lg text-[15px] font-medium"
+        >
+          <i class="fa-solid fa-globe pt-[1.5px]"></i>
+          <p>EN</p>
+        </button>
+        <i
+          class="fa-solid fa-bars xl:hidden text-xl text-[#008559] cursor-pointer"
+        ></i>
+      </div>
+    </nav>
+    <!-- Main -->
+    <main class="md:my-8 my-2 flex flex-col items-center">
+      <!-- Hero Section -->
+      <section
+        class="xl:w-[1200px] lg:h-[580px] lg:items-center md:h-[500px] md:flex-row md:rounded-3xl md:justify-center md:p-10 md:w-[90%] w-full h-fit bg-[#ffebd6] flex flex-col items-center px-5 py-8"
+      >
+        <div class="lg:w-1/2 md:items-start flex flex-col items-center gap-5">
+          <h1
+            class="md:text-6xl md:text-start md:leading-16 text-3xl text-center font-bold leading-12"
+          >
+            Welcome to
+            <span class="text-[#008559]">PreukSa</span>
+          </h1>
+          <p
+            class="md:text-xl md:text-start md:mr-10 text-md text-center text-black/70"
+          >
+            Our mission is to create a safe, supportive space where everyone
+            feels heard, understood, and empowered to prioritize their
+            well-being. Let's build a healthier, happier workplace together.
+          </p>
+          <div class="w-fit flex gap-5">
+            <a
+              class="block w-fit bg-[#008559] py-2.5 cursor-pointer px-5 text-lg rounded-lg text-white font-medium"
+            >
+              <i class="fa-solid fa-magnifying-glass mr-2"></i>Explore Now
+            </a>
+          </div>
+          <p class="text-[12px] text-gray-500/80">
+            By using this site, you agree with the terms & conditions
+          </p>
+        </div>
+        <div
+          class="lg:flex lg:flex-col lg:w-1/2 lg:h-full lg:flex-nowrap md:hidden w-[90%] flex flex-wrap flex-row gap-3 justify-center mt-5 items-center"
+        >
+          <img
+            class="lg:w-[320px] lg:h-1/2 w-[310px] h-[250px]"
+            src="asset/h1.PNG"
+            alt=""
+          />
+          <img
+            class="lg:w-[320px] lg:h-1/2 w-[310px] h-[250px]"
+            src="asset/h2.PNG"
+            alt=""
+          />
+        </div>
+      </section>
+      <!-- Benefit Section -->
+      <section
+        class="xl:w-[1200px] w-[90%] h-fit mt-20 grid md:grid-cols-2 grid-cols-1 gap-16"
+      >
+        <div class="flex flex-col items-center">
+          <div>
+            <img
+              src="asset/find_your_type.svg"
+              width="280"
+              height="280"
+              alt="1"
+            />
+          </div>
+          <h1 class="mt-5 text-2xl font-medium text-center">
+            Find out your personality type within minutes!
+          </h1>
+          <p class="mt-5 text-gray-500/70 text-lg text-center">
+            Our test offers in-depth and personalized insights, enabling you to
+            strategize your life and career more effectively.
+          </p>
+        </div>
+        <div class="flex flex-col items-center">
+          <div>
+            <img
+              src="asset/get_insights.svg"
+              width="280"
+              height="280"
+              alt="1"
+            />
+          </div>
+          <h1 class="mt-5 text-2xl font-medium text-center">
+            Discover life-changing insights.
+          </h1>
+          <p class="mt-5 text-gray-500/70 text-lg text-center">
+            92% of participants have successfully implemented changes to better
+            their personal and work environments following our recommendations.
+          </p>
+        </div>
+      </section>
+      <!-- Number Section -->
+      <section
+        class="xl:w-[1200px] xl:flex-nowrap flex-wrap w-[90%] mt-20 flex xl:gap-10 gap-8"
+      >
+        <div
+          class="xl:w-[60%] md:text-3xl md:h-[160px] h-[150px] text-2xl w-full bg-[#f5f6fa] flex items-center px-5 text-gray-500/90 rounded-2xl"
+        >
+          <h1>Uncover your exact personality type by completing our test.</h1>
+        </div>
+        <div
+          class="xl:w-[40%] md:h-[160px] h-[150px] w-full grid grid-cols-2 xl:gap-10 gap-8"
+        >
+          <span
+            class="bg-[#f5f6fa] flex flex-col justify-center px-5 text-5xl rounded-2xl"
+          >
+            <h1>100</h1>
+            <p class="md:text-lg text-[11px] mt-2 text-gray-500/90">
+              Questions Asked
+            </p>
+          </span>
+          <span
+            class="bg-[#f5f6fa] flex flex-col justify-center px-5 text-5xl rounded-2xl"
+          >
+            <h1>300</h1>
+            <p class="md:text-lg text-[11px] mt-2 text-gray-500/90">
+              Data points analyzed
+            </p>
+          </span>
+        </div>
+      </section>
+      <!-- Step Section -->
+      <section class="xl:w-[1200px] w-[90%] bg-[#f5f6fa] mt-20 p-8 rounded-3xl">
+        <h1 class="text-6xl md:text-start text-center">How it works</h1>
+        <div class="grid lg:grid-cols-3 grid-cols-1 gap-10 mt-10">
+          <div class="flex lg:flex-col flex-row gap-5">
+            <div
+              class="lg:size-[70px] lg:text-4xl size-[50px] bg-white flex justify-center items-center box-border font-bold text-xl text-gray-500/80 rounded-full border border-gray-500 pb-[2.5px]"
+            >
+              1
+            </div>
+            <span class="lg:w-full [width:calc(100%-70px)]">
+              <h1 class="lg:text-3xl text-2xl">Prepare yourself</h1>
+              <p class="text-gray-500/80 mt-2">
+                Ensure you're in a relaxed setting conducive to concentration
+                for the test.
+              </p>
+            </span>
+          </div>
+          <div class="flex lg:flex-col flex-row gap-5">
+            <div
+              class="lg:size-[70px] lg:text-4xl size-[50px] bg-white flex justify-center items-center box-border font-bold text-xl text-gray-500/80 rounded-full border border-gray-500 pb-[2.5px]"
+            >
+              2
+            </div>
+            <span class="lg:w-full [width:calc(100%-70px)]">
+              <h1 class="lg:text-3xl text-2xl">Complete the test</h1>
+              <p class="text-gray-500/80 mt-2">
+                Respond to 100 questions designed to reveal aspects of your
+                personality.
+              </p>
+            </span>
+          </div>
+          <div class="flex lg:flex-col flex-row gap-5">
+            <div
+              class="lg:size-[70px] lg:text-4xl size-[50px] bg-white flex justify-center items-center box-border font-bold text-xl text-gray-500/80 rounded-full border border-gray-500 pb-[3px]"
+            >
+              3
+            </div>
+            <span class="lg:w-full [width:calc(100%-70px)]">
+              <h1 class="lg:text-3xl text-2xl">Receive your insights</h1>
+              <p class="text-gray-500/80 mt-2">
+                Access your report to explore the various personality types and
+                find out where you belong!
+              </p>
+            </span>
+          </div>
+        </div>
+        <a
+          class="block w-fit bg-[#008559] py-2.5 cursor-pointer px-5 text-lg rounded-lg text-white font-medium mt-8"
+        >
+          <i class="fa-solid fa-mag"></i>
+          <i class="fa-solid fa-magnifying-glass mr-2"></i>Explore Now
+        </a>
+      </section>
+      <!-- Recieve Section -->
+      <section class="xl:w-[1200px] w-[90%] mt-20">
+        <h1 class="text-4xl font-medium text-center">Our Features</h1>
+        <div class="md:grid-cols-5 md:px-0 grid grid-cols-1 gap-5 mt-10 px-5">
+          <div class="md:flex-col md:items-center flex gap-5">
+            <span
+              class="size-[50px] text-lg bg-[#008559] rounded-full flex items-center justify-center text-white"
+            >
+              <i class="fa-solid fa-newspaper"></i>
+            </span>
+            <span
+              class="md:w-full md:items-center flex flex-col [width:calc(100%-70px)]"
+            >
+              <h1 class="md:text-center mb-2 font-medium text-lg">
+                Education Articles
+              </h1>
+              <p class="md:text-center text-gray-500/80 text-sm">
+                A highly detailed and straightforward report that reveals your
+                strengths and weaknesses.
+              </p>
+            </span>
+          </div>
+          <div class="flex md:flex-col md:items-center gap-5">
+            <span
+              class="size-[50px] text-lg bg-[#008559] rounded-full flex items-center justify-center text-white"
+            >
+              <i class="fa-solid fa-video"></i>
+            </span>
+            <span
+              class="md:w-full flex flex-col md:items-center [width:calc(100%-70px)]"
+            >
+              <h1 class="md:text-center mb-2 font-medium text-lg">
+                Video Content
+              </h1>
+              <p class="md:text-center text-gray-500/80 text-sm">
+                Activities designed to help you improve your personality
+                incrementally each day.
+              </p>
+            </span>
+          </div>
+          <div class="flex md:flex-col md:items-center gap-5">
+            <span
+              class="size-[50px] text-lg bg-[#008559] rounded-full flex items-center justify-center text-white"
+            >
+              <i class="fa-solid fa-user-secret"></i>
+            </span>
+            <span
+              class="md:w-full flex flex-col md:items-center [width:calc(100%-70px)]"
+            >
+              <h1 class="md:text-center mb-2 font-medium text-lg">
+                Anonymous Messaging Room
+              </h1>
+              <p class="md:text-center text-gray-500/80 text-sm">
+                Test Library Access to over 20 assessment tests to help you
+                evaluate your soft and hard skills.
+              </p>
+            </span>
+          </div>
+          <div class="flex md:flex-col md:items-center gap-5">
+            <span
+              class="size-[50px] text-lg bg-[#008559] rounded-full flex items-center justify-center text-white"
+            >
+              <i class="fa-solid fa-building"></i>
+            </span>
+            <span
+              class="md:w-full flex flex-col md:items-center [width:calc(100%-70px)]"
+            >
+              <h1 class="md:text-center mb-2 font-medium text-lg">
+                Organization registration
+              </h1>
+              <p class="md:text-center text-gray-500/80 text-sm">
+                Based on your test results, you can enroll in specific courses
+                aimed at enhancing your skills.
+              </p>
+            </span>
+          </div>
+          <div class="flex md:flex-col md:items-center gap-5">
+            <span
+              class="size-[50px] text-lg bg-[#008559] rounded-full flex items-center justify-center text-white"
+            >
+              <i class="fa-solid fa-hand-holding-heart"></i>
+            </span>
+            <span
+              class="md:w-full flex flex-col md:items-center [width:calc(100%-70px)]"
+            >
+              <h1 class="md:text-center mb-2 font-medium text-lg">
+                Motivation & Positive Content
+              </h1>
+              <p class="md:text-center text-gray-500/80 text-sm">
+                Upon completing the courses and passing the tests, you will
+                receive a downloadable certificate.
+              </p>
+            </span>
+          </div>
+        </div>
+      </section>
+      <!-- Expert Section -->
+      <section class="xl:w-[1200px] lg:grid-cols-2 w-[90%] mt-20 grid gap-5">
+        <div class="flex items-center justify-center">
+          <img
+            src="asset/expert.jpg"
+            class="w-full object-contain rounded-3xl"
+            alt=""
+          />
+        </div>
+        <div class="flex flex-col justify-center gap-1">
+          <h1 class="text-3xl font-[500]">
+            Associate Professor Dr. Kao Sovandara Specialist in Clinical
+            Psychology, Counseling Psychology, and Educational Science
+          </h1>
+          <h1 class="text-xl font-[500] mt-2">Education & Certifications:</h1>
+          <p class="text-black/80 text-lg pr-10">
+            2010 - Bachelor of Psychology
+          </p>
+          <p class="text-black/80 text-lg pr-10">
+            2011 - Bachelor of Arts in English
+          </p>
+          <p class="text-black/80 text-lg pr-10">
+            2012 - Eye Movement Trauma Therapy Certification (Hypnotism),
+            Thailand
+          </p>
+          <p class="text-black/80 text-lg pr-10">
+            2013 - Specialization in Clinical Psychology, Counseling Psychology,
+            and Educational Science
+          </p>
+          <p class="text-black/80 text-lg pr-10">
+            2019 - Family Psychotherapy Certification, China
+          </p>
+          <p class="text-black/80 text-lg pr-10">
+            2019 - Family Psychotherapy Certification, China
+          </p>
+          <p class="text-black/80 text-lg pr-10">
+            2021 - Educational Science (Psychology)
+          </p>
+        </div>
+      </section>
+      <!-- Contact section -->
+      <h1 class="my-8 text-3xl font-medium">Contact Us</h1>
+      <section
+        class="xl:w-[1200px] w-[90%] grid md:grid-cols-3 md:gap-2 gap-12 mt-7"
+      >
+        <div
+          class="flex flex-col items-center bg-gray-500/20 relative rounded h-[180px] pb-5 pt-16"
+        >
+          <div
+            class="size-[60px] bg-[#008559] rounded-full absolute -top-[20px] flex items-center justify-center text-white text-xl"
+          >
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <h1 class="text-2xl font-medium tracking-wide">Call Us</h1>
+          <a
+            href="tel:092517752"
+            class="mt-1 text-black/60 tracking-wide hover:text-[#008559] text-md"
+            >+855 92 517 752</a
+          >
+          <a
+            href="tel:070517752"
+            class="mt-1 text-black/60 tracking-wide hover:text-[#008559] text-md"
+            >+855 70 517 752</a
+          >
+        </div>
+        <div
+          class="flex flex-col items-center bg-gray-500/20 relative rounded h-[180px] pb-5 pt-16"
+        >
+          <div
+            class="size-[60px] bg-[#008559] rounded-full absolute -top-[20px] flex items-center justify-center text-white text-xl"
+          >
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <h1 class="text-2xl font-medium tracking-wide">Message Us</h1>
+          <a
+            href="mailto:kaovandara@yahoo.com"
+            class="mt-1 text-black/60 tracking-wide hover:text-[#008559] text-md"
+            >kaovandara@yahoo.com</a
+          >
+          <a
+            href="mailto:sovandarakao@gmail.com"
+            class="mt-1 text-black/60 tracking-wide hover:text-[#008559] text-md"
+            >sovandarakao@gmail.com</a
+          >
+        </div>
+        <div
+          class="flex flex-col items-center bg-gray-500/20 relative rounded h-[180px] pb-5 pt-16"
+        >
+          <div
+            class="size-[60px] bg-[#008559] rounded-full absolute -top-[20px] flex items-center justify-center text-white text-xl"
+          >
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <h1 class="text-2xl font-medium tracking-wide">Our Social Media</h1>
+          <div class="flex flex-row items-center justify-between mt-3 gap-7">
+            <a href=""
+              ><i class="fa-brands fa-facebook-f text-2xl text-[#3b5998]"></i
+            ></a>
+            <a href=""
+              ><i class="fa-brands fa-telegram text-2xl text-[#24A1DE]"></i
+            ></a>
+            <a href=""
+              ><i
+                class="fa-brands fa-facebook-messenger text-2xl text-[#168AFF]"
+              ></i
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="xl:w-[1200px] w-[90%] mt-5">
+      <div
+        class="md:flex-nowrap w-full border-y-2 border-grey-500/80 py-5 flex flex-row flex-wrap gap-5"
+      >
+        <div
+          class="md:w-[300px] md:border-b-0 border-b-2 py-2 border-grey-500/80 w-full md:block flex items-center flex-col"
+        >
+          <img
+            src="asset/logo.jpg"
+            class="md:w-[70px] md:h-[50px] w-[150px]"
+            alt=""
+          />
+          <p
+            class="md:text-sm md:text-start text-center text-lg mt-4 text-gray-500/80"
+          >
+            Personality type tests by certified psychologists and researchers.
+          </p>
+        </div>
+        <div class="md:[width:calc(100%-300px)] w-full">
+          <div
+            class="grid xl:grid-cols-3 grid-cols-2 text-gray-500/80 text-sm gap-3"
+          >
+            <ul class="flex flex-col gap-1">
+              <li><a class="hover:text-black">Home</a></li>
+              <li><a class="hover:text-black">About</a></li>
+              <li><a class="hover:text-black">Pricing</a></li>
+              <li><a class="hover:text-black">FAQs</a></li>
+              <li class="xl:hidden">
+                <a class="hover:text-black">Contact</a>
+              </li>
+            </ul>
+            <ul class="flex flex-col gap-1">
+              <li class="xl:block hidden">
+                <a class="hover:text-black">Contact</a>
+              </li>
+              <li><a class="hover:text-black">Sign in</a></li>
+              <li>
+                <a class="hover:text-black">Cancel Subscription</a>
+              </li>
+              <li class="xl:hidden">
+                <a class="hover:text-black">Privacy Policy</a>
+              </li>
+              <li class="xl:hidden">
+                <a class="hover:text-black">Terms of use</a>
+              </li>
+            </ul>
+            <ul class="flex-col gap-1 xl:flex hidden">
+              <li><a class="hover:text-black">Privacy Policy</a></li>
+              <li><a class="hover:text-black">Terms of use</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col h-fit mt-3 text-gray-500/80">
+            <h1 class="content text-md">
+              Disclaimer: The Site does not offer professional or definitively
+              accurate...
+            </h1>
+            <p class="seemore underline cursor-pointer">Read More</p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="w-full py-5 flex items-center justify-center text-gray-500/80"
+      >
+        © 2025 PreukSa™. All rights reserved.
+      </div>
+    </footer>
+  </body>
+  <script src="script.js"></script>
+</html>
